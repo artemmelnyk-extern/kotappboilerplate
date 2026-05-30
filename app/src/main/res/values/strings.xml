@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Boilerplate</string>
+    <string name="label_value">Value</string>
+    <string name="btn_action">Action</string>
+</resources>

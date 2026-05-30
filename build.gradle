@@ -1,0 +1,6 @@
+// Top-level build file: plugin version declarations only.
+// Module-specific config lives in app/build.gradle.
+plugins {
+    id 'com.android.application' version '8.4.0' apply false
+    id 'org.jetbrains.kotlin.android' version '1.9.25' apply false
+}
